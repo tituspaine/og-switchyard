@@ -2,7 +2,7 @@
 
 [Play in a browser](https://og-switchyard.tituspainework.workers.dev/) · [OG Games](https://oggames.orendrix.com/#game/switchyard)
 
-Run a miniature island railway. Flip junctions to guide each train to its matching station across eight increasingly busy shifts.
+Dispatch trains on sixteen routes. Link switch pairs, manage express services and time your holds on eight Night Rail shifts.
 
 ## How to play
 
